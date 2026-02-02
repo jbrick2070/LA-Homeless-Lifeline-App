@@ -1,0 +1,8 @@
+{
+  "name": "LA Lifeline",
+  "description": "A comprehensive resource dashboard for Los Angeles residents facing housing insecurity or financial hardship. Features AI-powered resource finding with real-time map data, benefit eligibility calculators, and document checklists.",
+  "requestFramePermissions": [
+    "geolocation",
+    "microphone"
+  ]
+}
